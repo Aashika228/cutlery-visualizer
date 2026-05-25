@@ -1,0 +1,31 @@
+id,name,material,style,color,occasion,price,rating,image_url
+1,Gold Rim Royal Plate,ceramic,luxury,white-gold,wedding,1500,4.9,https://i.pinimg.com/1200x/ec/a6/b8/eca6b8cfa59859cbba57ef0f1fd7b70f.jpg
+2,Floral Wedding Plate,ceramic,traditional,pastel,wedding,1200,4.7,https://i.pinimg.com/736x/3d/d2/cb/3dd2cb0a432e0b5e4ceeb88a304a6bc9.jpg
+3,Silver Embossed Plate,steel,luxury,silver,wedding,1000,4.6,https://i.pinimg.com/1200x/a5/5e/27/a55e279a382410e9b4076fd6b78172b1.jpg
+4,Classic White Wedding Plate,ceramic,minimal,white,wedding,900,4.5,https://i.pinimg.com/736x/d3/e3/e8/d3e3e8f2c02299ea75a28c3aa04aec7a.jpg
+5,Designer Glass Plate,glass,modern,transparent,wedding,1300,4.6,https://i.pinimg.com/control1/1200x/83/6b/6a/836b6aa3a302c7cf4618ee5f4b326a9d.jpg
+6,Marble Finish Plate,ceramic,luxury,white-grey,wedding,1400,4.8,https://i.pinimg.com/1200x/5b/c5/70/5bc57013cb7f8a484d994104db741608.jpg
+7,Buffet Steel Plate,steel,modern,silver,banquet,600,4.3,https://images.unsplash.com/photo-1556911220-bff31c812dba?w=400
+8,Round Catering Plate,melamine,simple,white,banquet,400,4.2,https://i.pinimg.com/736x/ba/39/59/ba39597c3571b675cd56b83efb4ff484.jpg
+9,Heavy Duty Banquet Plate,plastic,durable,white,banquet,350,4.1,https://i.pinimg.com/1200x/86/e5/14/86e514a9949ce4d5a779c743c38d8f72.jpg
+10,Elegant Buffet Plate,ceramic,modern,cream,banquet,700,4.4,https://i.pinimg.com/1200x/67/9a/d9/679ad9ca7ff62eefd40acf763b07a968.jpg
+11,Large Serving Plate,steel,industrial,silver,banquet,800,4.5,https://i.pinimg.com/1200x/3f/e3/e6/3fe3e6f528c0cd93b4012c501b317218.jpg
+12,Stackable Banquet Plate,plastic,simple,white,banquet,300,4,https://i.pinimg.com/1200x/ec/9a/09/ec9a09bf743c5a8d97368f850961cd6c.jpg
+13,Diwali Gold Pattern Plate,ceramic,festive,gold,festive,1100,4.8,https://i.pinimg.com/736x/57/84/71/57847154e6a8af34a328fd635d204aaa.jpg
+14,Rangoli Design Plate,ceramic,traditional,multicolor,festive,900,4.7,https://i.pinimg.com/736x/c8/c3/1e/c8c31ebffd41e3a7fea8ad36342eed69.jpg
+15,Brass Festive Plate,metal,traditional,gold,festive,1300,4.9,https://i.pinimg.com/1200x/b5/6c/c8/b56cc8da36e8bb0df29055fd7ae15c69.jpg
+16,Decorative Pattern Plate,ceramic,festive,red-gold,festive,950,4.6,https://i.pinimg.com/1200x/ec/a6/b8/eca6b8cfa59859cbba57ef0f1fd7b70f.jpg
+17,Ethnic Print Plate,ceramic,traditional,orange,festive,850,4.5,https://i.pinimg.com/736x/ba/ac/fe/baacfe6d7f53ea185beb99b2ac9e9ea1.jpg
+18,Glass Festive Plate,glass,modern,transparent,festive,1000,4.4,https://i.pinimg.com/1200x/67/bf/6c/67bf6c5f370a322107c68beaf7f0b77f.jpg
+19,Picnic Plastic Plate,plastic,casual,colorful,outdoor,200,4.2,https://i.pinimg.com/736x/98/aa/37/98aa379a148b2159fbc8d04a758428f8.jpg
+20,BBQ Plate Set,melamine,durable,black,outdoor,500,4.3,https://i.pinimg.com/736x/8e/3b/8e/8e3b8eeadb77750494384e054bf23175.jpg
+21,Camping Steel Plate,steel,rugged,silver,outdoor,350,4.4,https://i.pinimg.com/736x/24/ba/7d/24ba7d4b83c10e964150fabb887fe129.jpg
+22,Garden Party Plate,ceramic,casual,green,outdoor,600,4.5,https://i.pinimg.com/1200x/54/ca/16/54ca1674fd7c307f2748e028670d78f7.jpg
+23,Disposable Eco Plate,bamboo,eco,brown,outdoor,150,4.1,https://i.pinimg.com/1200x/7a/6f/5e/7a6f5e994c2bcd7f6f8d89a7627f33bd.jpg
+24,Lightweight Travel Plate,plastic,portable,white,outdoor,180,4,https://i.pinimg.com/1200x/0e/74/80/0e7480814e4dd6a070e8efa224a78587.jpg
+25,Premium Wedding Charger Plate,ceramic,luxury,gold,wedding,1800,4.9,https://i.pinimg.com/1200x/43/22/98/4322980e6e0ff72d00d534a2f606a600.jpg
+26,Banquet Serving Tray,steel,industrial,silver,banquet,900,4.5,https://i.pinimg.com/736x/d3/12/21/d31221801603107313a6269927f55629.jpg
+27,Festive Thali Plate,metal,traditional,gold,festive,1400,4.8,https://i.pinimg.com/1200x/dc/d8/ac/dcd8ac1ddda7aaf0065be88914a46e1f.jpg
+28,Outdoor Wooden Plate,wood,rustic,brown,outdoor,700,4.6,https://i.pinimg.com/1200x/e2/c9/c1/e2c9c11137d3939e6e89159d2f2adf81.jpg
+29,Modern Banquet Plate,ceramic,modern,grey,banquet,750,4.4,https://i.pinimg.com/1200x/eb/15/b3/eb15b3ce0acd2662727333bebc393330.jpg
+30,Luxury Festive Plate,ceramic,luxury,gold-red,festive,1600,4.9,https://i.pinimg.com/1200x/1d/0f/ba/1d0fba77cc07c8f3873e420b0630622e.jpg

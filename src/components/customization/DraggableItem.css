@@ -1,0 +1,109 @@
+.draggable-wrapper {
+  position: absolute;
+  cursor: grab;
+  z-index: 10;
+}
+
+.draggable-wrapper:active {
+  cursor: grabbing;
+}
+
+.draggable-wrapper.selected {
+  z-index: 100;
+}
+
+.draggable-wrapper.selected .draggable-item {
+  filter: drop-shadow(0 0 8px rgba(59, 130, 246, 0.8));
+}
+
+.draggable-item {
+  transition: transform 0.2s, filter 0.2s;
+  transform-origin: center center;
+}
+
+.item-content {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  user-select: none;
+}
+
+.item-emoji-display {
+  pointer-events: none;
+  line-height: 1;
+}
+
+.plate-image-wrapper {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  border: 1px solid rgba(255,255,255,0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+}
+
+.plate-visual-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.plate-logo-container {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 40%;
+  height: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+}
+
+.plate-logo {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  opacity: 0.85; /* Blend slightly with plate */
+}
+
+.item-controls {
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  display: flex;
+  gap: 0.5rem;
+  background: white;
+  padding: 0.3rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  z-index: 101;
+}
+
+.control-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--bg-primary);
+  color: var(--text-secondary);
+  transition: all 0.2s;
+}
+
+.control-btn:hover {
+  background: var(--bg-secondary);
+}
+
+.rotate-btn:hover {
+  color: var(--accent-color);
+}
+
+.delete-btn:hover {
+  color: #ef4444;
+}

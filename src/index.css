@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap');
+
+:root {
+  /* Core Atelier Pilates Vibe - Organic, Elegant, Minimalist */
+  --bg-primary: #fdfaf6; /* Very soft cream */
+  --bg-secondary: #f4f0eb; /* Warm oat */
+  --bg-tertiary: #ffffff; /* pure white for contrast areas */
+  
+  --text-primary: #33312e; /* Soft charcoal brown */
+  --text-secondary: #7a756f; /* Muted taupe/grey */
+  
+  /* Earthy accent (Taupe / Sand) */
+  --accent-color: #a39b8e;
+  --accent-hover: #8c8374;
+  
+  --border-color: #e8e3dc;
+  
+  --table-wood: #d9cdbd;
+  --table-glass: rgba(255, 255, 255, 0.4);
+  
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', serif;
+  --font-primary: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  letter-spacing: 0.3px;
+}
+
+h1, h2, h3, h4, h5, .serif-font {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  outline: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--accent-color);
+}
+
+/* Base App Layout */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Organic Soft Panels */
+.glass-panel {
+  background: rgba(253, 250, 246, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 20px rgba(51, 49, 46, 0.03);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* Custom Scrollbar minimal */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-color);
+}

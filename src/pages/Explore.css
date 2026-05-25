@@ -1,0 +1,134 @@
+.explore-page {
+  padding: 4rem 5%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.explore-hero {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.explore-hero h1 {
+  font-size: 2.8rem;
+  color: var(--text-primary);
+  margin-bottom: 2.5rem;
+}
+
+.search-bar {
+  max-width: 600px;
+  margin: 0 auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: 50px;
+  padding: 0.5rem 1.5rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+  transition: box-shadow 0.3s ease;
+}
+
+.search-bar:focus-within {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  border-color: var(--text-secondary);
+}
+
+.search-icon {
+  color: var(--text-secondary);
+  margin-right: 1rem;
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  padding: 1rem 0;
+  font-family: inherit;
+  font-size: 1.05rem;
+  color: var(--text-primary);
+  background: transparent;
+}
+
+.search-bar input:focus {
+  outline: none;
+}
+
+.theme-scroll {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+  margin-bottom: 3rem;
+  scrollbar-width: none;
+}
+
+.theme-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.theme-pill {
+  white-space: nowrap;
+  padding: 0.8rem 1.8rem;
+  border: 1px solid var(--border-color);
+  border-radius: 30px;
+  background-color: transparent;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.theme-pill:hover {
+  background-color: var(--text-primary);
+  color: var(--bg-primary);
+}
+
+.explore-grid {
+  /* Masonry style approximation using CSS Grid */
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  grid-auto-flow: dense;
+}
+
+.explore-card {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 3/4;
+}
+
+.explore-card:nth-child(even) {
+  aspect-ratio: 1/1;
+}
+
+.explore-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.explore-card:hover img {
+  transform: scale(1.05);
+}
+
+.card-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 2rem 1.5rem;
+  background: linear-gradient(to top, rgba(0,0,0,0.4), transparent);
+  color: white;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.explore-card:hover .card-overlay {
+  opacity: 1;
+}
+
+.card-overlay span {
+  font-size: 1.4rem;
+}
